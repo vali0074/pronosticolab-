@@ -1,0 +1,89 @@
+
+
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PronósticoLab</title>
+
+<style>
+
+body{font-family:Arial,sans-serif;background:#101827;color:white;margin:0;padding:20px}
+
+main{max-width:600px;margin:auto}
+
+h1{color:#45d483}
+
+.card{background:#1d293b;padding:18px;border-radius:12px;margin:15px 0}
+
+input,button{box-sizing:border-box;width:100%;padding:13px;margin:7px 0;border-radius:8px;border:0;font-size:16px}
+
+button{background:#27b56b;color:white;font-weight:bold}
+
+.result{font-size:18px;line-height:1.8}
+
+small{color:#b9c5d5}
+
+</style>
+
+</head>
+
+<body>
+
+<main>
+
+<h1>PronósticoLab</h1>
+
+<p>Laboratorio de análisis de fútbol</p>
+
+<div class="card">
+
+<h3>Analizar partido</h3>
+
+<input id="local" placeholder="Equipo local">
+
+<input id="visitante" placeholder="Equipo visitante">
+
+<button onclick="analizar()">Analizar partido</button>
+
+</div>
+
+<div class="card">
+
+<h3>Resultados</h3>
+
+<div id="resultado" class="result">Introduce los dos equipos.</div>
+
+</div>
+
+<small>Versión inicial de prueba. Las probabilidades son ilustrativas, no datos reales.</small>
+
+</main>
+
+<script>
+
+function analizar(){
+
+const l=document.getElementById('local').value.trim();
+
+const v=document.getElementById('visitante').value.trim();
+
+const r=document.getElementById('resultado');
+
+if(!l||!v){r.textContent='Introduce los nombres de los dos equipos.';return;}
+
+r.innerHTML='<b>'+l+' - '+v+'</b><br>BTTS: Pendiente de datos<br>Más de 1,5 goles: Pendiente de datos<br>Más de 2,5 goles: Pendiente de datos<br>Córners: Pendiente de datos<br>1X2: Pendiente de datos';
+
+}
+
+</script>
+
+</body>
+
+</html>
